@@ -1,0 +1,137 @@
+[2025-09-17 12:39:16] Processing input_docs\1154_01_1929_0059_0005.pdf...
+[2025-09-17 12:39:16] ⚠️ Retry 1/3 after error: Gemini API error for 1154_01_1929_0059_0005.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.68s
+[2025-09-17 12:39:18] ⚠️ Retry 2/3 after error: Gemini API error for 1154_01_1929_0059_0005.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.22s
+[2025-09-17 12:39:20] ⚠️ Retry 3/3 after error: Gemini API error for 1154_01_1929_0059_0005.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.90s
+[2025-09-17 12:39:25] ❌ Gemini request failed for input_docs\1154_01_1929_0059_0005.pdf, chunk 1
+[2025-09-17 12:39:25] ⚠️ Retry 1/3 after error: Gemini API error for 1154_01_1929_0059_0005.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.66s
+[2025-09-17 12:39:27] ⚠️ Retry 2/3 after error: Gemini API error for 1154_01_1929_0059_0005.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.32s
+[2025-09-17 12:39:29] ⚠️ Retry 3/3 after error: Gemini API error for 1154_01_1929_0059_0005.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.33s
+[2025-09-17 12:39:33] ✅ Completed input_docs\1154_01_1929_0059_0005.pdf
+[2025-09-17 12:39:33] Processing input_docs\1155_01_1929_0141_0002.pdf...
+[2025-09-17 12:39:33] ⚠️ Retry 1/3 after error: Gemini API error for 1155_01_1929_0141_0002.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.96s
+[2025-09-17 12:39:35] ⚠️ Retry 2/3 after error: Gemini API error for 1155_01_1929_0141_0002.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.13s
+[2025-09-17 12:39:37] ⚠️ Retry 3/3 after error: Gemini API error for 1155_01_1929_0141_0002.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.67s
+[2025-09-17 12:39:42] ❌ Gemini request failed for input_docs\1155_01_1929_0141_0002.pdf, chunk 1
+[2025-09-17 12:39:42] ⚠️ Retry 1/3 after error: Gemini API error for 1155_01_1929_0141_0002.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.37s
+[2025-09-17 12:39:43] ⚠️ Retry 2/3 after error: Gemini API error for 1155_01_1929_0141_0002.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.33s
+[2025-09-17 12:39:46] ⚠️ Retry 3/3 after error: Gemini API error for 1155_01_1929_0141_0002.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.63s
+[2025-09-17 12:39:50] ✅ Completed input_docs\1155_01_1929_0141_0002.pdf
+[2025-09-17 12:39:50] Processing input_docs\1155_01_1929_0192_0006.pdf...
+[2025-09-17 12:39:50] ⚠️ Retry 1/3 after error: Gemini API error for 1155_01_1929_0192_0006.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.58s
+[2025-09-17 12:39:52] ⚠️ Retry 2/3 after error: Gemini API error for 1155_01_1929_0192_0006.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.11s
+[2025-09-17 12:39:54] ⚠️ Retry 3/3 after error: Gemini API error for 1155_01_1929_0192_0006.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.67s
+[2025-09-17 12:39:59] ❌ Gemini request failed for input_docs\1155_01_1929_0192_0006.pdf, chunk 1
+[2025-09-17 12:39:59] ⚠️ Retry 1/3 after error: Gemini API error for 1155_01_1929_0192_0006.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.76s
+[2025-09-17 12:40:01] ⚠️ Retry 2/3 after error: Gemini API error for 1155_01_1929_0192_0006.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.92s
+[2025-09-17 12:40:04] ⚠️ Retry 3/3 after error: Gemini API error for 1155_01_1929_0192_0006.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.79s
+[2025-09-17 12:40:08] ✅ Completed input_docs\1155_01_1929_0192_0006.pdf
+[2025-09-17 12:40:08] Processing input_docs\1173_01_1921_0080_0004.pdf...
+[2025-09-17 12:40:08] ⚠️ Retry 1/3 after error: Gemini API error for 1173_01_1921_0080_0004.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.89s
+[2025-09-17 12:40:10] ⚠️ Retry 2/3 after error: Gemini API error for 1173_01_1921_0080_0004.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.01s
+[2025-09-17 12:40:12] ⚠️ Retry 3/3 after error: Gemini API error for 1173_01_1921_0080_0004.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.52s
+[2025-09-17 12:40:17] ❌ Gemini request failed for input_docs\1173_01_1921_0080_0004.pdf, chunk 1
+[2025-09-17 12:40:17] ⚠️ Retry 1/3 after error: Gemini API error for 1173_01_1921_0080_0004.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.02s
+[2025-09-17 12:40:18] ⚠️ Retry 2/3 after error: Gemini API error for 1173_01_1921_0080_0004.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.11s
+[2025-09-17 12:40:20] ⚠️ Retry 3/3 after error: Gemini API error for 1173_01_1921_0080_0004.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.18s
+[2025-09-17 12:40:24] ✅ Completed input_docs\1173_01_1921_0080_0004.pdf
+[2025-09-17 12:40:24] Processing input_docs\1176_01_1920_0215_0003.pdf...
+[2025-09-17 12:40:24] ⚠️ Retry 1/3 after error: Gemini API error for 1176_01_1920_0215_0003.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.88s
+[2025-09-17 12:40:26] ⚠️ Retry 2/3 after error: Gemini API error for 1176_01_1920_0215_0003.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.79s
+[2025-09-17 12:40:29] ⚠️ Retry 3/3 after error: Gemini API error for 1176_01_1920_0215_0003.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.54s
+[2025-09-17 12:40:33] ❌ Gemini request failed for input_docs\1176_01_1920_0215_0003.pdf, chunk 1
+[2025-09-17 12:40:33] ⚠️ Retry 1/3 after error: Gemini API error for 1176_01_1920_0215_0003.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.90s
+[2025-09-17 12:40:35] ⚠️ Retry 2/3 after error: Gemini API error for 1176_01_1920_0215_0003.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.23s
+[2025-09-17 12:40:38] ⚠️ Retry 3/3 after error: Gemini API error for 1176_01_1920_0215_0003.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.04s
+[2025-09-17 12:40:42] ✅ Completed input_docs\1176_01_1920_0215_0003.pdf
+[2025-09-17 12:40:42] Processing input_docs\1176_01_1920_0216_0003.pdf...
+[2025-09-17 12:40:42] ⚠️ Retry 1/3 after error: Gemini API error for 1176_01_1920_0216_0003.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.74s
+[2025-09-17 12:40:43] ⚠️ Retry 2/3 after error: Gemini API error for 1176_01_1920_0216_0003.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.48s
+[2025-09-17 12:40:46] ⚠️ Retry 3/3 after error: Gemini API error for 1176_01_1920_0216_0003.pdf_part1 using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.69s
+[2025-09-17 12:40:51] ❌ Gemini request failed for input_docs\1176_01_1920_0216_0003.pdf, chunk 1
+[2025-09-17 12:40:51] ⚠️ Retry 1/3 after error: Gemini API error for 1176_01_1920_0216_0003.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 1.44s
+[2025-09-17 12:40:52] ⚠️ Retry 2/3 after error: Gemini API error for 1176_01_1920_0216_0003.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 2.36s
+[2025-09-17 12:40:54] ⚠️ Retry 3/3 after error: Gemini API error for 1176_01_1920_0216_0003.pdf_merge using gemini-2.5-flash: Unknown field for GenerateContentRequest: request_options. Waiting 4.57s
+[2025-09-17 12:41:19] Processing input_docs\1154_01_1929_0059_0005.pdf...
+[2025-09-17 12:41:37] ❌ JSON parsing failed for input_docs\1154_01_1929_0059_0005.pdf, chunk 1
+[2025-09-17 12:41:52] ✅ Completed input_docs\1154_01_1929_0059_0005.pdf
+[2025-09-17 12:41:52] Processing input_docs\1155_01_1929_0141_0002.pdf...
+[2025-09-17 12:42:00] ❌ JSON parsing failed for input_docs\1155_01_1929_0141_0002.pdf, chunk 1
+[2025-09-17 12:42:26] ✅ Completed input_docs\1155_01_1929_0141_0002.pdf
+[2025-09-17 12:42:26] Processing input_docs\1155_01_1929_0192_0006.pdf...
+[2025-09-17 12:42:41] ❌ JSON parsing failed for input_docs\1155_01_1929_0192_0006.pdf, chunk 1
+[2025-09-17 12:42:57] ✅ Completed input_docs\1155_01_1929_0192_0006.pdf
+[2025-09-17 12:42:57] Processing input_docs\1173_01_1921_0080_0004.pdf...
+[2025-09-17 12:43:13] ❌ JSON parsing failed for input_docs\1173_01_1921_0080_0004.pdf, chunk 1
+[2025-09-17 12:43:46] ✅ Completed input_docs\1173_01_1921_0080_0004.pdf
+[2025-09-17 12:43:46] Processing input_docs\1176_01_1920_0215_0003.pdf...
+[2025-09-17 12:44:10] ❌ JSON parsing failed for input_docs\1176_01_1920_0215_0003.pdf, chunk 1
+[2025-09-17 12:44:29] ✅ Completed input_docs\1176_01_1920_0215_0003.pdf
+[2025-09-17 12:44:29] Processing input_docs\1176_01_1920_0216_0003.pdf...
+[2025-09-17 12:44:42] ❌ JSON parsing failed for input_docs\1176_01_1920_0216_0003.pdf, chunk 1
+[2025-09-17 12:45:01] ✅ Completed input_docs\1176_01_1920_0216_0003.pdf
+[2025-09-17 12:45:01] Processing input_docs\1176_01_1920_0220_0004.pdf...
+[2025-09-17 12:45:21] ❌ JSON parsing failed for input_docs\1176_01_1920_0220_0004.pdf, chunk 1
+[2025-09-17 12:45:33] ✅ Completed input_docs\1176_01_1920_0220_0004.pdf
+[2025-09-17 12:45:33] Processing input_docs\1178_01_1919_0270_0002.pdf...
+[2025-09-17 12:45:52] ❌ JSON parsing failed for input_docs\1178_01_1919_0270_0002.pdf, chunk 1
+[2025-09-17 12:46:20] ✅ Completed input_docs\1178_01_1919_0270_0002.pdf
+[2025-09-17 12:46:20] Processing input_docs\1178_01_1919_0307_0002.pdf...
+[2025-09-17 12:46:36] ❌ JSON parsing failed for input_docs\1178_01_1919_0307_0002.pdf, chunk 1
+[2025-09-17 12:46:57] ✅ Completed input_docs\1178_01_1919_0307_0002.pdf
+[2025-09-17 12:46:57] Processing input_docs\1203_01_1909_0331_0004.pdf...
+[2025-09-17 12:47:06] ❌ JSON parsing failed for input_docs\1203_01_1909_0331_0004.pdf, chunk 1
+[2025-09-17 12:47:54] ✅ Completed input_docs\1203_01_1909_0331_0004.pdf
+[2025-09-17 12:47:54] Processing input_docs\1211_01_1905_0022_0005.pdf...
+[2025-09-17 12:48:07] ❌ JSON parsing failed for input_docs\1211_01_1905_0022_0005.pdf, chunk 1
+[2025-09-17 12:48:34] ✅ Completed input_docs\1211_01_1905_0022_0005.pdf
+[2025-09-17 12:48:34] Processing input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf...
+[2025-09-17 12:49:00] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 1
+[2025-09-17 12:49:33] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 2
+[2025-09-17 12:49:50] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 3
+[2025-09-17 12:50:07] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 4
+[2025-09-17 12:50:33] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 5
+[2025-09-17 12:50:56] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 6
+[2025-09-17 12:51:15] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 7
+[2025-09-17 12:51:41] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 8
+[2025-09-17 12:51:51] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 9
+[2025-09-17 12:52:13] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 10
+[2025-09-17 12:52:43] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 11
+[2025-09-17 12:52:49] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 12
+[2025-09-17 12:53:12] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 13
+[2025-09-17 12:53:48] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 14
+[2025-09-17 12:54:19] ❌ JSON parsing failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 15
+[2025-09-17 12:55:19] ⚠️ Retry 1/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_merge using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 1.42s
+[2025-09-17 12:56:20] ⚠️ Retry 2/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_merge using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 2.20s
+[2025-09-17 12:57:22] ⚠️ Retry 3/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_merge using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 4.76s
+[2025-09-17 12:57:27] ✅ Completed input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf
+[2025-09-17 13:40:50] Processing input_docs\1154_01_1929_0059_0005.pdf...
+[2025-09-17 13:40:53] ✅ Completed input_docs\1154_01_1929_0059_0005.pdf
+[2025-09-17 13:40:53] Processing input_docs\1155_01_1929_0141_0002.pdf...
+[2025-09-17 13:41:01] ✅ Completed input_docs\1155_01_1929_0141_0002.pdf
+[2025-09-17 13:41:01] Processing input_docs\1155_01_1929_0192_0006.pdf...
+[2025-09-17 13:41:08] ✅ Completed input_docs\1155_01_1929_0192_0006.pdf
+[2025-09-17 13:41:08] Processing input_docs\1173_01_1921_0080_0004.pdf...
+[2025-09-17 13:41:39] ✅ Completed input_docs\1173_01_1921_0080_0004.pdf
+[2025-09-17 13:41:39] Processing input_docs\1176_01_1920_0215_0003.pdf...
+[2025-09-17 13:41:51] ✅ Completed input_docs\1176_01_1920_0215_0003.pdf
+[2025-09-17 13:41:51] Processing input_docs\1176_01_1920_0216_0003.pdf...
+[2025-09-17 13:42:06] ✅ Completed input_docs\1176_01_1920_0216_0003.pdf
+[2025-09-17 13:42:06] Processing input_docs\1176_01_1920_0220_0004.pdf...
+[2025-09-17 13:42:08] ✅ Completed input_docs\1176_01_1920_0220_0004.pdf
+[2025-09-17 13:42:08] Processing input_docs\1178_01_1919_0270_0002.pdf...
+[2025-09-17 13:42:47] ✅ Completed input_docs\1178_01_1919_0270_0002.pdf
+[2025-09-17 13:42:47] Processing input_docs\1178_01_1919_0307_0002.pdf...
+[2025-09-17 13:42:50] ✅ Completed input_docs\1178_01_1919_0307_0002.pdf
+[2025-09-17 13:42:50] Processing input_docs\1203_01_1909_0331_0004.pdf...
+[2025-09-17 13:43:16] ✅ Completed input_docs\1203_01_1909_0331_0004.pdf
+[2025-09-17 13:43:16] Processing input_docs\1211_01_1905_0022_0005.pdf...
+[2025-09-17 13:43:19] ✅ Completed input_docs\1211_01_1905_0022_0005.pdf
+[2025-09-17 13:43:19] Processing input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf...
+[2025-09-17 13:45:05] ⚠️ Retry 1/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_part2 using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 1.20s
+[2025-09-17 13:46:06] ⚠️ Retry 2/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_part2 using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 2.95s
+[2025-09-17 13:47:09] ⚠️ Retry 3/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_part2 using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 4.00s
+[2025-09-17 13:47:13] ❌ Gemini request failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 2
+[2025-09-17 13:49:59] ⚠️ Retry 1/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_part7 using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 1.14s
+[2025-09-17 13:51:00] ⚠️ Retry 2/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_part7 using gemini-2.5-flash: 504 Deadline Exceeded. Waiting 2.73s
+[2025-09-17 13:52:03] ⚠️ Retry 3/3 after error: Gemini API error for 2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf_part7 using gemini-2.5-flash: 504 The request timed out. Please try again.. Waiting 4.47s
+[2025-09-17 13:52:07] ❌ Gemini request failed for input_docs\2024 - 05 - 20 TUCCI_Martiny_ Alle origini della Superga_Quaderno CDS_N10_2007.pdf, chunk 7

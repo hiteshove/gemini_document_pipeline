@@ -1,0 +1,9 @@
+{
+  "document": "1203_01_1909_0331_0004.pdf",
+  "model_used": "gemini-2.5-flash",
+  "chunks": [
+    {
+      "url": "http://www.archiviolastampa.it/"
+    }
+  ]
+}

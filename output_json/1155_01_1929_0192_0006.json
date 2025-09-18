@@ -1,0 +1,9 @@
+{
+  "document": "1155_01_1929_0192_0006.pdf",
+  "model_used": "gemini-2.5-flash",
+  "chunks": [
+    {
+      "url": "http://www.archiviolastampa.it/"
+    }
+  ]
+}

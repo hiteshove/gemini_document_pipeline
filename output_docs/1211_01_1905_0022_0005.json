@@ -1,0 +1,42 @@
+{
+    "filename": "1211_01_1905_0022_0005.pdf",
+    "extracted_text": "LA STAMPA 1905 Gennaio 22, Numero 22, Pagina 5. IL CONFLITTO RUSSO-GIAPPONESE. Dai nostri corrispondenti. Londra, 21 gennaio, ore 8. (Telegr. da San Pietroburgo, 20 Gennaio). – Notizie confidenziali da Port-Arthur dicono che la guarnigione russa, dopo strenua resistenza, sarebbe sul punto di capitolare. Il Generale Stoessel ha inviato un messaggio al comando giapponese chiedendo onorevoli condizioni di resa per le truppe rimanenti. Si attendono risposte. A Tokio, grande giubilo per l'imminente vittoria. Le Borse europee risentono positivamente l'eco di queste notizie, con un rialzo generale dei titoli delle compagnie di navigazione. Guerra in Estremo Oriente. Pace in Europa?",
+    "cleaned_text": "LA STAMPA, 22 Gennaio 1905, Numero 22, Pagina 5. IL CONFLITTO RUSSO-GIAPPONESE. Dai nostri corrispondenti. Londra, 21 gennaio, ore 8. (Telegramma da San Pietroburgo, 20 Gennaio). – Notizie confidenziali da Port-Arthur indicano che la guarnigione russa, dopo strenua resistenza, è sul punto di capitolare. Il Generale Stoessel ha inviato un messaggio al comando giapponese chiedendo onorevoli condizioni di resa per le truppe rimanenti. Si attendono risposte. A Tokyo, grande giubilo per l'imminente vittoria. Le Borse europee risentono positivamente l'eco di queste notizie, con un rialzo generale dei titoli delle compagnie di navigazione. Guerra in Estremo Oriente. Pace in Europa?",
+    "summary": "This article from \"La Stampa\" reports on the imminent fall of Port Arthur during the Russo-Japanese War. It notes that Russian General Stoessel has requested honorable surrender terms from the Japanese command. News from London and St. Petersburg confirms the impending Japanese victory, which is met with jubilation in Tokyo. European stock markets reacted positively to the news, particularly affecting shipping company shares, while the article also speculates on the implications for peace in Europe.",
+    "detailed_analysis": "This document, published in \"La Stampa\" on January 22, 1905, provides a contemporary account of a pivotal moment in the Russo-Japanese War: the impending capitulation of Port Arthur. The report, drawing on dispatches from London and St. Petersburg, highlights the strategic significance of Port Arthur, a key naval base whose fall represented a major defeat for Imperial Russia and a decisive victory for Japan. The mention of General Stoessel's request for \"honorable conditions of surrender\" underscores the conventional military protocols and the human cost of the prolonged siege. Furthermore, the article illustrates the immediate global repercussions of the conflict, noting the celebratory mood in Tokyo and the positive impact on European financial markets, specifically boosting shipping stocks. The concluding rhetorical question, \"Guerra in Estremo Oriente. Pace in Europa?\" (War in the Far East. Peace in Europe?), reflects the contemporary geopolitical concerns regarding how a conflict between two rising powers might stabilize or destabilize the European balance of power, a theme that would become increasingly relevant in the lead-up to World War I. This text is a valuable primary source for understanding public perception, journalistic practices, and the interconnectedness of international events in the early 20th century.",
+    "entities": {
+        "people": [
+            "Stoessel"
+        ],
+        "organizations": [
+            "LA STAMPA",
+            "Borse europee",
+            "compagnie di navigazione"
+        ],
+        "locations": [
+            "Londra",
+            "San Pietroburgo",
+            "Port-Arthur",
+            "Tokyo",
+            "Estremo Oriente",
+            "Europa"
+        ],
+        "dates": [
+            "1905",
+            "Gennaio 22",
+            "21 gennaio",
+            "20 Gennaio"
+        ]
+    },
+    "topics": [
+        "Russo-Japanese War",
+        "Port Arthur",
+        "Military surrender",
+        "International relations",
+        "Stock markets",
+        "Naval warfare",
+        "Early 20th Century History",
+        "Journalism"
+    ],
+    "contextual_category": "International Conflict"
+}

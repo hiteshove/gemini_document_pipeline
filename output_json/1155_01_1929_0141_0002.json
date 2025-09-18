@@ -1,0 +1,11 @@
+{
+  "document": "1155_01_1929_0141_0002.pdf",
+  "model_used": "gemini-2.5-flash",
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "type": "document",
+      "url": "http://www.archiviolastampa.it/"
+    }
+  ]
+}
