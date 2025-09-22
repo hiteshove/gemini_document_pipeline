@@ -1,13 +1,14 @@
 import google.generativeai as genai
 import os
 from dotenv import load_dotenv
+from config import DOC_MODEL
 
 # Load environment variables from .env
 load_dotenv()
 
 # Configure Gemini
 API_KEY = os.getenv("GEMINI_API_KEY")
-DOC_MODEL = os.getenv("LANGUAGE_MODEL", "gemini-2.5-flash")
+#DOC_MODEL = os.getenv("LANGUAGE_MODEL")
 
 if not API_KEY:
     raise RuntimeError("❌ GEMINI_API_KEY not found. Please set it in your .env file.")

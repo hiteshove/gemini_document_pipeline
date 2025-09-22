@@ -8,7 +8,8 @@ import re
 import time
 import random
 
-from gemini_client import analyze_document_with_gemini, DOC_MODEL
+from config import DOC_MODEL, VERBOSE
+from gemini_client import analyze_document_with_gemini
 from utils import save_json, log_message
 
 # -------------------------
@@ -84,6 +85,17 @@ def call_with_retry(func, *args, retries=3, **kwargs):
             time.sleep(wait)
     raise
 
+# -------------------------
+# PDF TEXT EXTRACTION
+# -------------------------
+def preprocess(text: str) -> str:
+    """
+    Basic text preprocessing: normalize whitespace, remove non-printable chars.
+    """
+    text = re.sub(r'\s+', ' ', text)  # collapse whitespace
+    text = ''.join(c for c in text if c.isprintable())  # remove non-printable
+    return text.strip()
+
 
 # -------------------------
 # MAIN PROCESSING
@@ -97,13 +109,12 @@ def process_document(pdf_path: str):
     - Locally merge results into a single JSON
     - Save JSON
     """
-    print(f"🔎 Processing {pdf_path}...")
     log_message(f"Processing {pdf_path}...")
 
     extracted_text = extract_text_from_pdf(pdf_path)
 
     # ---- SMART CHUNKING (split by paragraphs) ----
-    MAX_CHARS = 4000
+    MAX_CHARS = 400
     paragraphs = re.split(r'\n\s*\n', extracted_text)
     chunks, current = [], ""
 
@@ -119,8 +130,12 @@ def process_document(pdf_path: str):
     all_responses = []
 
     # ---- PROCESS EACH CHUNK ----
+    if VERBOSE:
+        print(f"🧩 Document {pdf_path} split into {len(chunks)} chunks.")
     for idx, chunk in enumerate(chunks):
         try:
+            chunk = preprocess(chunk)
+
             # Strict JSON-only prompt
             prompt = (
                 "Return ONLY valid JSON. "
@@ -130,6 +145,7 @@ def process_document(pdf_path: str):
                 f"Chunk {idx+1} of document:\n\n{chunk}"
             )
 
+            print(f"➡️ Sending chunk {idx+1}/{len(chunks)} to Gemini...")
             raw_response = call_with_retry(
                 analyze_document_with_gemini,
                 prompt,
